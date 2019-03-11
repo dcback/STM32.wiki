@@ -4,3 +4,4 @@
     * Address : 0x08000000
     * Size : 0x5294
     * Data Width : 32 bits
+1. It' can be Program upload & monitoring by USB Serial(Maple) as same as Arduino.
