@@ -3,3 +3,5 @@
 3. Arduino STM32 파일이 포함 된 [zip 파일](https://github.com/rogerclarkmelbourne/Arduino_STM32/archive/master.zip)을 다운로드
 4. zip 파일의 압축을 풀고 Arduino_STM32 폴더를 [Arduino 스케치 폴더] / [hardware] / [Arduino_STM32]에 놓습니다. '하드웨어'폴더가 아직 없으면 만듭니다. 예제 경로는 다음과 같습니다. C : \ Users \ <사용자> \ Documents \ Arduino \ hardware \ Arduino_STM32
 5. [Windows에서 설치](https://wiki.stm32duino.com/index.php?title=Installation_on_Windows)
+
+* STM32F1xx/GD32F1xx boards by stm32duino must not installed
